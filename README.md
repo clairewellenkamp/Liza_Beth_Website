@@ -89,6 +89,11 @@ To use a picture, put the image file next to the page and replace what is inside
 with `<img src="your-image.jpg" alt="what the picture shows">`. It is cropped to fit
 automatically.
 
+**Posting date.** Each card and each letter shows the date it was posted:
+`<time class="lb-letter-date" datetime="YYYY-MM-DD">Month D, YYYY</time>`, on the card
+before the read time, and at the top of the letter as "date · N min read". Copy it from
+another letter when adding a new one.
+
 **Scheduling a letter.** Add `data-publish="YYYY-MM-DD"` to both the card and the
 `<article>`, and they stay hidden until that date (in the reader's own time zone), then appear
 on their own. "My Funeral Observed" uses this for 2 November 2026. The "… letters so far" count

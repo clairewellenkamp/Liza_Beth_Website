@@ -517,6 +517,8 @@ blockquote{font-family:var(--font-subtitle);font-style:italic;font-weight:var(--
 .lb-letter-card__body{padding:var(--space-6) var(--space-6) var(--space-6);display:flex;flex-direction:column;gap:var(--space-3);justify-content:center}
 .lb-letter-card__meta{display:flex;gap:var(--space-3);align-items:baseline;flex-wrap:wrap}
 .lb-letter-card__time{font-size:var(--size-caption);color:var(--text-faint)}
+.lb-letter-date{font-size:var(--size-caption);color:var(--text-soft)}
+.lb-letter-card__dot{font-size:var(--size-caption);color:var(--text-faint);margin:0 calc(var(--space-2) * -1)}
 .lb-letter-card__title{font-family:var(--font-display);font-weight:var(--weight-display);font-size:var(--size-h2);line-height:var(--leading-h2);margin:0;color:var(--text)}
 .lb-letter-card__excerpt{margin:0;color:var(--text-soft);max-width:none;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .lb-letter-card__more{font-family:var(--font-body);font-weight:var(--weight-bold);font-size:var(--size-ui);letter-spacing:var(--tracking-ui);color:var(--link);margin-top:var(--space-2)}
@@ -632,7 +634,7 @@ blockquote{font-family:var(--font-subtitle);font-style:italic;font-weight:var(--
           <img src="leanie-and-meanie.jpg" style="object-position:50% 45%" width="1200" height="1600" alt="A cobbled footbridge strewn with wet autumn leaves leads between stone railings and glowing street lamps toward an ornate old building at night, framed by dark trees">
         </span>
         <span class="lb-letter-card__body">
-          <span class="lb-letter-card__meta"><span class="lb-card__eyebrow">Short story</span><span class="lb-letter-card__time">2 min read</span></span>
+          <span class="lb-letter-card__meta"><span class="lb-card__eyebrow">Short story</span><time class="lb-letter-date" datetime="2026-11-02">November 2, 2026</time><span class="lb-letter-card__dot" aria-hidden="true">·</span><span class="lb-letter-card__time">2 min read</span></span>
           <span class="lb-letter-card__title">My Funeral Observed</span>
           <span class="lb-letter-card__excerpt">They didn’t play the Metallica song I asked for. This was all Melanie Baskervilla could think as she stood in line behind her mother at her own funeral.</span>
           <span class="lb-letter-card__more">Read the letter &rarr;</span>
@@ -643,7 +645,7 @@ blockquote{font-family:var(--font-subtitle);font-style:italic;font-weight:var(--
           <img src="moon-gold-and-silver-horses.jpg" width="1200" height="800" alt="A man in a hat and a small blond girl crouch in tall grass at night, watching two glowing white horses graze beneath a full moon and desert buttes">
         </span>
         <span class="lb-letter-card__body">
-          <span class="lb-letter-card__meta"><span class="lb-card__eyebrow">Short story</span><span class="lb-letter-card__time">5 min read</span></span>
+          <span class="lb-letter-card__meta"><span class="lb-card__eyebrow">Short story</span><time class="lb-letter-date" datetime="2026-10-14">October 14, 2026</time><span class="lb-letter-card__dot" aria-hidden="true">·</span><span class="lb-letter-card__time">5 min read</span></span>
           <span class="lb-letter-card__title">Moon Gold and Silver Horses</span>
           <span class="lb-letter-card__excerpt">The moon peaked through the clouds in broken whispers. The only noise was the hsssh hssh of the dry field bending under the path of the soft wind. It always started that way.</span>
           <span class="lb-letter-card__more">Read the letter &rarr;</span>
@@ -660,7 +662,7 @@ blockquote{font-family:var(--font-subtitle);font-style:italic;font-weight:var(--
           <img src="a-letter-to-a-writer-in-waiting.jpg" style="object-position:50% 90%" width="1600" height="1600" alt="An open book rests on a polished wooden window seat beside a paneled shutter, below a tall many-paned window looking out on green and copper-leaved trees">
         </span>
         <span class="lb-letter-card__body">
-          <span class="lb-letter-card__meta"><span class="lb-card__eyebrow">Poem</span><span class="lb-letter-card__time">4 min read</span></span>
+          <span class="lb-letter-card__meta"><span class="lb-card__eyebrow">Poem</span><time class="lb-letter-date" datetime="2026-10-16">October 16, 2026</time><span class="lb-letter-card__dot" aria-hidden="true">·</span><span class="lb-letter-card__time">4 min read</span></span>
           <span class="lb-letter-card__title">A Letter to a Writer in Waiting:</span>
           <span class="lb-letter-card__excerpt">Well, hello there! Or maybe a hullo! would be a little more welcoming at the moment. I see you have a couple stories bouncing around that old noggin’ of yours.</span>
           <span class="lb-letter-card__more">Read the letter &rarr;</span>
@@ -679,7 +681,7 @@ blockquote{font-family:var(--font-subtitle);font-style:italic;font-weight:var(--
     </div>
     <span class="lb-card__eyebrow">Short story</span>
     <h2 class="lb-letter__title" id="my-funeral-observed-title">My Funeral Observed</h2>
-    <p class="lb-letter__time">2 min read</p>
+    <p class="lb-letter__time"><time class="lb-letter-date" datetime="2026-11-02">November 2, 2026</time> &middot; 2 min read</p>
     <div class="lb-prose lb-prose--story">
 <p><em>They didn’t play the Metallica song I asked for.</em></p>
 <p>This was all Melanie Baskervilla could think as she stood in line behind her mother at her own funeral.</p>
@@ -704,7 +706,7 @@ blockquote{font-family:var(--font-subtitle);font-style:italic;font-weight:var(--
       <img src="a-letter-to-a-writer-in-waiting.jpg" style="object-position:50% 90%" width="1600" height="1600" alt="An open book rests on a polished wooden window seat beside a paneled shutter, below a tall many-paned window looking out on green and copper-leaved trees" loading="lazy">
     </div>
     <span class="lb-card__eyebrow">Poem</span>
-    <p class="lb-letter__time">4 min read</p>
+    <p class="lb-letter__time"><time class="lb-letter-date" datetime="2026-10-16">October 16, 2026</time> &middot; 4 min read</p>
     <div class="lb-poem-sheet"><div class="lb-poem-sheet__frame">
       <div class="lb-poem">
         <h2 class="lb-poem__title" id="a-letter-to-a-writer-in-waiting-title">A Letter to a Writer in Waiting:</h2>
@@ -729,7 +731,7 @@ blockquote{font-family:var(--font-subtitle);font-style:italic;font-weight:var(--
     </div>
     <span class="lb-card__eyebrow">Short story</span>
     <h2 class="lb-letter__title" id="moon-gold-and-silver-horses-title">Moon Gold and Silver Horses</h2>
-    <p class="lb-letter__time">5 min read</p>
+    <p class="lb-letter__time"><time class="lb-letter-date" datetime="2026-10-14">October 14, 2026</time> &middot; 5 min read</p>
     <div class="lb-prose lb-prose--story">
             <p>The moon peaked through the clouds in broken whispers. The only noise was the hsssh hssh of the dry field bending under the path of the soft wind. It always started that way. Yet, each time, the moonlight bouncing off the grass, the almost dry sparkle of the air, these moments just before the arrival of the beasts, they made Kiedreth’s mouth dry and the spaces between his bones shiver. He spat out the piece of the dried grass between his teeth onto the cracked ground. It landed next to the little girl. Her grip on his trousers shifted but she didn’t flinch. The child wasn’t much taller than his knee. Kiedreth deepened his grimace. His mouth felt even dryer without the grass to chew, but he didn’t want to break what was left of his teeth.</p>
 <p>“Whensit goingta get to gettin?” whispered the scratchy voice below and ahead of him. “My knees are startin ta talk up somethin fierce.”</p>
