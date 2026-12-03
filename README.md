@@ -89,6 +89,11 @@ To use a picture, put the image file next to the page and replace what is inside
 with `<img src="your-image.jpg" alt="what the picture shows">`. It is cropped to fit
 automatically.
 
+**The "Latest letter" card.** Above the section cards, a wide card always points to the
+newest letter on the page (the one with the latest posting date), with its title and
+opening lines. It updates itself; there is nothing to edit when a letter is added. A
+letter scheduled with `data-publish` only becomes the latest once its date arrives.
+
 **The section cards.** The Letters page opens on one card per section (Short stories,
 Series, Poems), three to a row, with the Substack card below. Each section card shows the
 photo and title of that section's newest letter automatically, going by the letters'
