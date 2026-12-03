@@ -89,6 +89,14 @@ To use a picture, put the image file next to the page and replace what is inside
 with `<img src="your-image.jpg" alt="what the picture shows">`. It is cropped to fit
 automatically.
 
+**The section cards.** The Letters page opens on one card per section (Short stories,
+Series, Poems), three to a row, with the Substack card below. Each section card shows the
+photo and title of that section's newest letter automatically, going by the letters'
+posting dates, so adding a letter to a section updates its card. Clicking a card opens
+`letters.html#short-stories`, `#series` or `#poems`. To add a new section, copy a card in
+`<nav class="lb-shelf">` and a `<div class="lb-letters__group" id="..." data-section hidden>`
+group, with the same id.
+
 **Posting date.** Each card and each letter shows the date it was posted:
 `<time class="lb-letter-date" datetime="YYYY-MM-DD">Month D, YYYY</time>`, on the card
 before the read time, and at the top of the letter as "date · N min read". Copy it from
