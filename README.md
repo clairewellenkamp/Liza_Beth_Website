@@ -8,7 +8,7 @@ Open `index.html` in a browser and it works — including straight off a USB sti
 | `index.html` | Hero with the gilt lockup and arched window, three cloth-bound book nav cards, featured novel, signup — and the LB dragon |
 | `about.html` | *About Liza* with her author portrait (`liza-beth-portrait.jpg`) in a gilt oval frame over the title band, her signature (`liza-beth-signature.png`), and the riddle card with its "turn off the lights" switch |
 | `books.html` | *The Fall Before Flight* — cover art, back-of-book summary, **Liza's progress** bars, Chapter One |
-| `letters.html` | *Letters from Liza* — "My Funeral Observed" (from 2 Nov 2026) and "Moon Gold and Silver Horses" under **Short stories**, a Substack card, signup |
+| `letters.html` | *Letters from Liza* — "Moon Gold and Silver Horses" under **Short stories**, "My Funeral Observed" under **Series**, a Substack card, signup |
 
 Supporting files: `favicon.ico`, `favicon-32.png`, `apple-touch-icon.png`, `icon-512.png`, and
 `fall-before-flight-cover.jpg` (the rough-draft cover, used on the home and Books pages).
